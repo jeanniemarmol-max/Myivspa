@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Basel Week Reel</title>
+<link rel="stylesheet" href="base.css"><script src="engine.js"></script></head><body>
+<div class="bg"></div>
+<div class="orb" id="o1" style="width:520px;height:520px;background:#5fb0ee;left:-120px;top:200px"></div>
+<div class="orb" id="o2" style="width:600px;height:600px;background:#3b5fd0;right:-180px;top:1100px"></div>
+
+<!-- S1 HOOK 0-2.6 -->
+<div class="layer" style="top:600px">
+  <div class="kicker" data-pop="0.05,2.5,30">POV</div>
+  <div class="h1" style="margin-top:30px" data-pop="0.2,2.5">It's <span class="sky">Basel week</span> in Miami</div>
+  <div class="h2" style="margin-top:50px;font-size:72px" data-slam="1.05,2.5">…and you said <span class="gold">yes</span> to every party 🥂</div>
+</div>
+
+<!-- S2 CHECKLIST 2.8-7.6 -->
+<div class="layer" style="top:400px">
+  <div class="kicker" data-pop="2.8,7.5,30">The plan</div>
+  <div style="width:100%;margin-top:40px">
+    <div class="card" data-pop="3.0,7.5,80"><div class="ic">🖼️</div><div class="t">Thursday<small>3 gallery openings</small></div><div class="check">✓</div></div>
+    <div class="card" data-pop="3.7,7.5,80"><div class="ic">🌆</div><div class="t">Friday<small>Rooftop till 2am</small></div><div class="check">✓</div></div>
+    <div class="card" data-pop="4.4,7.5,80"><div class="ic">🛥️</div><div class="t">Saturday<small>Boat day + dinner + afters</small></div><div class="check">✓</div></div>
+    <div class="card" data-pop="5.3,7.5,80" style="border-color:var(--coral)"><div class="ic">🫠</div><div class="t">Sunday<small>Brunch at 11 …somehow?</small></div><div class="x">?</div></div>
+  </div>
+</div>
+
+<!-- S3 TURN 7.8-10.6 -->
+<div class="layer" style="top:640px">
+  <div class="h3" data-pop="7.8,10.5,40" style="color:#b9cdf0">Sunday's plan:</div>
+  <div class="h1" style="margin-top:30px;font-size:132px" data-slam="8.3,10.5">We come<br><span class="sky">to you.</span></div>
+  <div class="body" style="margin-top:46px" data-pop="9.0,10.5,30">Mobile IV therapy at your<br>hotel, condo or Airbnb.</div>
+</div>
+
+<!-- S4 CTA 10.8-15 -->
+<div class="layer" style="top:520px">
+  <div data-pop="10.8,,40" class="logo">
+    <svg width="120" height="104" viewBox="0 0 120 104"><path d="M60 100 C20 70 0 50 0 28 C0 10 14 0 30 0 C44 0 54 8 60 18 C66 8 76 0 90 0 C106 0 120 10 120 28 C120 50 100 70 60 100Z" fill="#5fb0ee"/></svg>
+    <div class="word">MY<b>IV</b>SPA</div><div class="sub">personalized wellness</div>
+  </div>
+  <div class="body" style="margin-top:56px" data-pop="11.2,,30">Hydrate. Recharge. Feel your best.</div>
+  <div style="margin-top:60px" data-pop="11.7,,40"><span class="pill">Comment “BASEL” to book</span></div>
+  <div class="h3" style="margin-top:40px;font-size:46px;color:#dbe9ff" data-pop="12.3,,30">Send this to your Basel crew 💌</div>
+  <div class="handle" style="margin-top:60px" data-pop="12.8,,20">@myivspamiami</div>
+</div>
+<script>window.DURATION=15;window.onSeek=t=>{o1.style.transform=`translate(${Math.sin(t*.5)*80}px,${t*18}px)`;o2.style.transform=`translate(${Math.cos(t*.4)*90}px,${-t*20}px)`;}</script>
+</body></html>

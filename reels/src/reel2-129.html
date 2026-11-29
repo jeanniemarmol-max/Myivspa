@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><script src="engine.js"></script></head><body><div class="bg"></div><div class="orb" id="o1" style="width:520px;height:520px;background:#5fb0ee;left:-120px;top:200px"></div><div class="orb" id="o2" style="width:600px;height:600px;background:#3b5fd0;right:-180px;top:1100px"></div>
+<!-- HOOK 0-2.4 -->
+<div class="layer" style="top:640px">
+  <div class="h1" style="font-size:250px;line-height:1" data-slam="0.05,2.3"><span class="gold" id="num">$129</span></div>
+  <div class="h2" style="margin-top:30px" data-pop="0.5,2.3">in Brickell<br>gets you…</div>
+</div>
+<!-- OPTIONS 2.5-7.4 -->
+<div class="layer" style="top:470px">
+  <div style="width:100%">
+    <div class="card" data-pop="2.5,7.3,80"><div class="ic">🥂</div><div class="t">One bottomless brunch<small>tip not included</small></div></div>
+    <div class="card" data-pop="3.5,7.3,80"><div class="ic">🚕</div><div class="t">One 2am surge ride<small>to South Beach and back</small></div></div>
+    <div class="card" data-pop="4.5,7.3,80"><div class="ic">🍸</div><div class="t">Four Brickell cocktails<small>…and a headache</small></div></div>
+  </div>
+  <div class="h1" style="margin-top:70px;font-size:180px" data-slam="5.8,7.3"><span class="sky">OR</span></div>
+</div>
+<!-- REVEAL 7.5-11.6 -->
+<div class="layer" style="top:330px">
+  <div data-pop="7.5,11.5,60" style="position:relative;width:300px;height:520px">
+    <svg width="300" height="520" viewBox="0 0 300 520">
+      <rect x="125" y="0" width="50" height="40" rx="10" fill="#cfe6ff"/>
+      <path d="M40 40 H260 Q280 40 280 60 V330 Q280 380 230 390 L170 400 V430 H130 V400 L70 390 Q20 380 20 330 V60 Q20 40 40 40Z" fill="rgba(255,255,255,.14)" stroke="#cfe6ff" stroke-width="6"/>
+      <clipPath id="bag"><path d="M40 40 H260 Q280 40 280 60 V330 Q280 380 230 390 L170 400 V430 H130 V400 L70 390 Q20 380 20 330 V60 Q20 40 40 40Z"/></clipPath>
+      <rect id="fluid" x="0" y="140" width="300" height="300" fill="#5fb0ee" clip-path="url(#bag)" opacity=".85"/>
+      <text x="150" y="250" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="36" fill="#fff">MY IV SPA</text>
+      <line x1="150" y1="430" x2="150" y2="520" stroke="#cfe6ff" stroke-width="6"/>
+      <circle id="drop" cx="150" cy="450" r="12" fill="#9fd3ff"/>
+    </svg>
+  </div>
+  <div class="kicker" style="margin-top:40px" data-pop="8.0,11.5,30">Essential Wellness IV</div>
+  <div class="h2" style="margin-top:20px" data-pop="8.3,11.5">A full IV drip,<br><span class="sky">delivered to your door.</span></div>
+  <div style="margin-top:40px" data-pop="9.0,11.5,30"><span class="tag">💧 Hydration</span><span class="tag">⚡ Energy</span><span class="tag">✨ Beauty &amp; Glow</span></div>
+</div>
+<!-- CTA 11.8-15 -->
+<div class="layer" style="top:560px">
+  <div class="logo" data-pop="11.8,,40"><svg width="120" height="104" viewBox="0 0 120 104"><path d="M60 100 C20 70 0 50 0 28 C0 10 14 0 30 0 C44 0 54 8 60 18 C66 8 76 0 90 0 C106 0 120 10 120 28 C120 50 100 70 60 100Z" fill="#5fb0ee"/></svg><div class="word">MY<b>IV</b>SPA</div><div class="sub">personalized wellness</div></div>
+  <div class="h3" style="margin-top:60px" data-pop="12.2,,30">Same <span class="gold">$129</span>. Better Monday.</div>
+  <div style="margin-top:56px" data-pop="12.7,,40"><span class="pill">Comment “DRIP” to book</span></div>
+  <div class="handle" style="margin-top:60px" data-pop="13.2,,20">@myivspamiami</div>
+</div>
+<script>window.DURATION=15;const _o=window.onSeek;setTimeout(()=>{const f=window.onSeek;window.onSeek=t=>{f&&f(t);const p=(t*1.4)%1;drop.setAttribute("cy",440+p*70);drop.setAttribute("opacity",1-p);fluid.setAttribute("y",140+Math.max(0,t-8)*12);}},0);</script>
+<script>window.onSeek=t=>{o1.style.transform=`translate(${Math.sin(t*.5)*80}px,${t*18}px)`;o2.style.transform=`translate(${Math.cos(t*.4)*90}px,${-t*20}px)`;}</script></body></html>
